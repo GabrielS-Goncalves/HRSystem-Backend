@@ -1,6 +1,7 @@
 import express from "express";
 import cors from "cors";
 import chalk from "chalk";
+import cookieParser from "cookie-parser";
 import "dotenv/config";
 import { privateRouters } from "./src/routes/private/routes.js";
 import { publicRouters } from "./src/routes/public/routes.js";
@@ -11,6 +12,7 @@ const app = express();
 const port = process.env.HTTP_PORT;
 
 app.use(express.json());
+app.use(cookieParser())
 app.use(cors({
   origin: "http://localhost:5173",
   credential: true,
