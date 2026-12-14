@@ -6,7 +6,7 @@ import "dotenv/config";
 import { privateRouters } from "./src/routes/private/routes.js";
 import { publicRouters } from "./src/routes/public/routes.js";
 import { testsRouters } from "./src/routes/tests/routes.js";
-import { postgresConnect, postgresDisconnect } from "./src/configs/postgresDatabase.js";
+import { postgresConnect, postgresDisconnect } from "./src/configs/connections/postgresDatabase.js";
 
 const app = express();
 const port = process.env.HTTP_PORT;
