@@ -1,6 +1,6 @@
 import bcrypt from "bcrypt";
 import jwt from "jsonwebtoken";
-import { postgresConnector } from "../../configs/postgresDatabase.js";
+import { postgresConnector } from "../../configs/connections/postgresDatabase.js";
 
 const jwtSecret = process.env.JWT_SECRET;
 

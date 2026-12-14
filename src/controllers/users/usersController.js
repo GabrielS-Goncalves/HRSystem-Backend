@@ -1,7 +1,7 @@
 import bcrypt from "bcrypt";
 import chalk from "chalk";
 import "dotenv/config";
-import { postgresConnector } from "../../configs/postgresDatabase.js";
+import { postgresConnector } from "../../configs/connections/postgresDatabase.js";
 
 // const jwtSecret = process.env.JWT_SECRET;
 
